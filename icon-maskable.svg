@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ISCA Playbook">
+  <!-- Maskable launcher icon: dark glyph on a light ground, drawn inside the 80%
+       safe zone so a circular or squircle crop keeps it whole. -->
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f2f3" />
+      <stop offset="1" stop-color="#d6ebff" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#ground)" />
+  <g transform="translate(256,268) scale(0.68) translate(-256,-268)">
+    <g fill="none" stroke="#2c455d" stroke-width="24" stroke-linecap="square">
+      <path d="M116,392 A140,140 0 0 1 396,392" />
+      <path d="M70,392 A186,186 0 0 1 442,392" stroke-width="15" stroke-dasharray="26 22" />
+      <path d="M48,392 H464" />
+      <path d="M214,392 V436 H298 V392" stroke-width="18" />
+    </g>
+    <circle cx="256" cy="300" r="32" fill="#2c455d" />
+  </g>
+</svg>

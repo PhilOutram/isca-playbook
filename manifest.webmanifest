@@ -1,0 +1,25 @@
+{
+  "name": "ISCA Playbook",
+  "short_name": "Playbook",
+  "description": "ISCA Hockey 4th XI: 14 animated 4-3-3 plays for building out, progressing, attacking, pressing and defending.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f2f3",
+  "theme_color": "#f2f2f3",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

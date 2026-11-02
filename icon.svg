@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hockey shooting circle and ball">
+  <!-- Transparent glyph for the browser tab: the shooting circle, its dashed
+       outer circle, the goal and the ball. -->
+  <g fill="none" stroke="#5980a6" stroke-width="22" stroke-linecap="square">
+    <path d="M116,392 A140,140 0 0 1 396,392" />
+    <path d="M70,392 A186,186 0 0 1 442,392" stroke-width="14" stroke-dasharray="26 22" />
+    <path d="M48,392 H464" />
+    <path d="M214,392 V436 H298 V392" stroke-width="16" />
+  </g>
+  <circle cx="256" cy="300" r="30" fill="#5980a6" />
+</svg>

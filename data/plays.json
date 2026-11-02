@@ -1,0 +1,6389 @@
+{
+ "meta": {
+  "team": "ISCA Hockey 4th XI",
+  "formation": "4-3-3",
+  "units": "metres; x = 0..55 across (left touchline = 0), y = 0..91.4 (our back-line = 0, we attack upwards)",
+  "note": "Each step is a full snapshot of every player position. Opposition keys are arbitrary ids. ballHolder is a key in ours or opp."
+ },
+ "sourceStatuses": {
+  "club": [
+   "Club playbook",
+   "#5980a6",
+   "#f2f2f3"
+  ],
+  "src": [
+   "Sourced",
+   "#d6ebff",
+   "#2c455d"
+  ],
+  "adapt": [
+   "Partly sourced",
+   "#e7e7ea",
+   "#424244"
+  ],
+  "ours": [
+   "Our addition",
+   "transparent",
+   "#5d5d60"
+  ]
+ },
+ "sources": {
+  "club": {
+   "title": "ISCA 4ths playbook slides",
+   "by": "Supplied by the captain"
+  },
+  "kuijper": {
+   "title": "Formation/structure",
+   "by": "E. Kuijper, Sport Session Planner",
+   "url": "https://www.sportsessionplanner.com/s/9A7lb/Formation-structure.html"
+  },
+  "ths_build": {
+   "title": "Building out from the back without turning it over",
+   "by": "The Hockey Site (Coates, Noall, Tanuscio, McAleese)",
+   "url": "https://thehockeysite.com/how-do-i-get-my-team-building-out-from-the-back-without-turning-it-over/"
+  },
+  "ths_press": {
+   "title": "How do we beat a press, especially off free hits and 16s?",
+   "by": "The Hockey Site (Coates, Noall, Tanuscio)",
+   "url": "https://thehockeysite.com/how-do-we-beat-a-press-in-field-hockey-especially-off-free-hits-and-16s/"
+  },
+  "ths_lc": {
+   "title": "Defending a long corner without conceding a penalty corner",
+   "by": "The Hockey Site (Browne, Cheesman, Tanuscio)",
+   "url": "https://thehockeysite.com/how-do-i-defend-a-long-corner-without-conceding-a-penalty-corner/"
+  },
+  "ths_form": {
+   "title": "What formation should I play?",
+   "by": "The Hockey Site (Tanuscio, Coates)",
+   "url": "https://thehockeysite.com/what-formation-should-i-play-in-field-hockey-and-how-do-i-pick-the-right-system/"
+  },
+  "ths_tan": {
+   "title": "From game scenarios to training: man-to-man, long corners",
+   "by": "The Hockey Site (Fede Tanuscio)",
+   "url": "https://my.thehockeysite.com/p/from-game-to-training-in-field-hockey"
+  },
+  "ssp_out": {
+   "title": "Outletting Practice",
+   "by": "Sport Session Planner",
+   "url": "https://www.sportsessionplanner.com/s/JN0di/Outletting-Practice.html"
+  },
+  "ssp_press": {
+   "title": "Pressing",
+   "by": "Sport Session Planner",
+   "url": "https://www.sportsessionplanner.com/s/zGP3i/Pressing.html"
+  },
+  "ssp_att": {
+   "title": "Attacking Principles",
+   "by": "Sport Session Planner (N. Foad)",
+   "url": "https://www.sportsessionplanner.com/s/LPZFh/Attacking-Principles.html"
+  },
+  "lead": {
+   "title": "How to execute the half-court zonal press",
+   "by": "LEAD Field Hockey (M. Cosma)",
+   "url": "https://www.leadfieldhockey.com/blog/half-court-zonal-press-field-hockey"
+  },
+  "sp_cp": {
+   "title": "Counter-pressing: winning the ball back in 5 seconds",
+   "by": "Sportplan",
+   "url": "https://www.sportplan.net/drills/Hockey/trends/counter-pressing-five-seconds-2025-05.jsp"
+  },
+  "ht_out": {
+   "title": "Playing out from the back",
+   "by": "hockeytraining.co.uk",
+   "url": "https://www.hockeytraining.co.uk/playing-out-from-the-back/"
+  },
+  "ht_press": {
+   "title": "Press",
+   "by": "hockeytraining.co.uk",
+   "url": "https://www.hockeytraining.co.uk/press/"
+  },
+  "ht_zonal": {
+   "title": "Zonal press",
+   "by": "hockeytraining.co.uk",
+   "url": "https://www.hockeytraining.co.uk/zonal-press/"
+  },
+  "ht_base": {
+   "title": "Sideline attacking & D work (baseline run)",
+   "by": "hockeytraining.co.uk",
+   "url": "https://www.hockeytraining.co.uk/sideline-attacking-d-work/"
+  },
+  "ht_prin": {
+   "title": "My coaching game play principles",
+   "by": "hockeytraining.co.uk",
+   "url": "https://www.hockeytraining.co.uk/my-coaching-game-play-principles/"
+  },
+  "sm_lc": {
+   "title": "How to take a long corner",
+   "by": "Sportmentary",
+   "url": "https://sportmentary.com/field-hockey/field-hockey-basics/take-long-corner-field-hockey/"
+  },
+  "fih": {
+   "title": "Rules of Hockey (effective 1 November 2026)",
+   "by": "FIH",
+   "url": "https://www.fih.hockey/static-assets/pdf/2026_09_14_fih_rules_of_hockey_2027_clean.pdf"
+  }
+ },
+ "plays": [
+  {
+   "id": "c1",
+   "num": "01",
+   "core": true,
+   "phase": "Build",
+   "name": "Defenders: safe outlets",
+   "trigger": "Our back four has the ball and their forwards are pressing.",
+   "why": "If every defender is a safe, unpressured outlet for the one next to them, we keep the ball. If their forwards push up, we drop deeper — which leaves space behind them.",
+   "zones": [],
+   "points": [
+    "Always be a safe outlet for the defender nearest you.",
+    "Stay far enough from your nearest attacker to receive and play without being threatened.",
+    "Wide defenders receive higher than their attacker — first touch out of their reach."
+   ],
+   "mistakes": [
+    "Standing level with or behind your attacker, so they can step in.",
+    "Defenders pushing up to “stay with” their forwards — drop instead and keep the space behind them."
+   ],
+   "drill": "Back four vs their three forwards in our 23. Defenders must keep a safe outlet on both sides of the ball at all times. Freeze play: check each defender can receive without being threatened.",
+   "jobs": {
+    "RCH": "Sweeper: on the ball, look for the safe outlet.",
+    "LCH": "Drop for the safe pass; keep your distance from their CF/RF.",
+    "LB": "Receive higher than their RF — first touch out of their reach.",
+    "RB": "Drop for the safe pass; space from their LF. Option up the line to RM."
+   },
+   "sources": {
+    "status": "club",
+    "from": [
+     {
+      "text": "Three principles for defenders’ positioning: safe outlet, far enough from your attacker, wide defender receives higher.",
+      "refs": [
+       "club"
+      ]
+     },
+     {
+      "text": "Win the plus-one in the build-up.",
+      "refs": [
+       "ths_build"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Positions traced from the club slides. Labels mapped to the rest of the app: SW → RCH, CB → LCH, LF/RF → LW/RW.",
+     "Step-by-step order, opposition movement and the drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Ball with the RCH (our sweeper). Rule 1: be a safe outlet for the defender nearest you.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       21,
+       11.5
+      ],
+      "RCH": [
+       39.1,
+       12.8
+      ],
+      "RB": [
+       50,
+       18
+      ],
+      "LM": [
+       13.5,
+       35.5
+      ],
+      "CM": [
+       38.8,
+       31.5
+      ],
+      "RM": [
+       51.2,
+       35.4
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       21.6,
+       16.9
+      ],
+      "f2": [
+       33.6,
+       22.2
+      ],
+      "f3": [
+       45.6,
+       19.5
+      ],
+      "m1": [
+       16.8,
+       34.8
+      ],
+      "m2": [
+       38.9,
+       35.3
+      ],
+      "m3": [
+       52.9,
+       37.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "RB and LCH drop to give safe passes. If their forwards push higher, we drop deeper — that’s fine, it makes space behind them.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       39.1,
+       12.8
+      ],
+      "RB": [
+       51.7,
+       13.1
+      ],
+      "LM": [
+       13.5,
+       35.5
+      ],
+      "CM": [
+       38.8,
+       31.5
+      ],
+      "RM": [
+       51.2,
+       35.4
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       21.6,
+       16.9
+      ],
+      "f2": [
+       33.6,
+       22.2
+      ],
+      "f3": [
+       45.6,
+       19.5
+      ],
+      "m1": [
+       16.8,
+       34.8
+      ],
+      "m2": [
+       38.9,
+       35.3
+      ],
+      "m3": [
+       52.9,
+       37.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "RCH plays to LCH. Rule 2: be far enough from your nearest attacker to get the ball and play it without being threatened.",
+     "ballHolder": "LCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       39.1,
+       12.8
+      ],
+      "RB": [
+       51.7,
+       13.1
+      ],
+      "LM": [
+       13.5,
+       35.5
+      ],
+      "CM": [
+       38.8,
+       31.5
+      ],
+      "RM": [
+       51.2,
+       35.4
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       21.2,
+       15.5
+      ],
+      "f2": [
+       33.6,
+       22.2
+      ],
+      "f3": [
+       45.6,
+       19.5
+      ],
+      "m1": [
+       16.8,
+       34.8
+      ],
+      "m2": [
+       38.9,
+       35.3
+      ],
+      "m3": [
+       52.9,
+       37.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "Rule 3: the wide defender receives higher than their attacker. LB’s first touch takes the ball out of reach of their RF.",
+     "ballHolder": "LB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       6,
+       25
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       39.1,
+       12.8
+      ],
+      "RB": [
+       51.7,
+       13.1
+      ],
+      "LM": [
+       13.5,
+       35.5
+      ],
+      "CM": [
+       38.8,
+       31.5
+      ],
+      "RM": [
+       51.2,
+       35.4
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       18,
+       18
+      ],
+      "f2": [
+       33.6,
+       22.2
+      ],
+      "f3": [
+       45.6,
+       19.5
+      ],
+      "m1": [
+       16.8,
+       34.8
+      ],
+      "m2": [
+       38.9,
+       35.3
+      ],
+      "m3": [
+       52.9,
+       37.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "num": "02",
+   "core": true,
+   "phase": "Build",
+   "name": "Patient build: skip a defender",
+   "trigger": "The opposition aren’t pressing high.",
+   "why": "Moving it patiently round the back shifts their forwards. Once they’re shifted, one skip pass gets the ball wide faster than they can cover, and the freed defender has space to use.",
+   "zones": [
+    {
+     "k": "box",
+     "x0": 34.2,
+     "x1": 53.9,
+     "y0": 9.9,
+     "y1": 32.4,
+     "label": "CREATED SPACE"
+    }
+   ],
+   "points": [
+    "Not pressed high? Be patient — move it round the back until you can skip a defender.",
+    "Ball pace, to the open stick: in front of a player running onto it, straight to a player who’ll pass early.",
+    "Freed defender: carry to change angles and make a 2v1, or pass early. Never carry into contact."
+   ],
+   "mistakes": [
+    "Forcing it forward before the space has been made.",
+    "Carrying into a defender instead of into space."
+   ],
+   "drill": "Back four + CM vs three forwards in our half. Pass round the back: a skip pass that reaches a half back in space scores 1; a carry or early pass out of the space box scores 2. Carry into contact = turnover.",
+   "jobs": {
+    "LB": "Start it; be patient.",
+    "LCH": "Look past the RCH — the skip pass is on.",
+    "RB": "Receive higher than their forward; carry to make a 2v1, or pass early.",
+    "RW": "Break out when RB looks up."
+   },
+   "sources": {
+    "status": "club",
+    "from": [
+     {
+      "text": "Not pressed high: pass patiently round the back until you can skip a defender; ball pace to the open stick; freed defender carries or passes early, never into contact.",
+      "refs": [
+       "club"
+      ]
+     },
+     {
+      "text": "Moving it across the back shifts their forwards; ball pace makes space.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Find the free man; look for the furthest pass.",
+      "refs": [
+       "ht_out"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Positions traced from the club slides. Labels mapped to the rest of the app: SW → RCH, CB → LCH, LF/RF → LW/RW.",
+     "Step-by-step order, opposition movement and the drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Not pressed high. Ball with LB. Their forwards have shifted to our left — space is opening on the right.",
+     "ballHolder": "LB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51,
+       22.3
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       34.5,
+       34.8
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       35.8,
+       38.3
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "Be patient: round the back to the LCH. Ball pace — hard and flat to the open stick.",
+     "ballHolder": "LCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51,
+       22.3
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       34.5,
+       34.8
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       22,
+       17
+      ],
+      "f3": [
+       31,
+       15
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       35.8,
+       38.3
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "LCH skips the RCH and plays straight to the RB. The ball gets wide faster than they can cover.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51,
+       22.3
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       34.5,
+       34.8
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       22,
+       17
+      ],
+      "f3": [
+       37,
+       14
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       35.8,
+       38.3
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "RB is higher than their nearest attacker: carry to change the angle and make an easy 2v1. Do NOT carry into contact.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51,
+       31
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       33,
+       40
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       22,
+       17
+      ],
+      "f3": [
+       37,
+       14
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       43,
+       37
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "Or the early pass: long up the line into space for the RW breaking out.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51,
+       31
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       33,
+       40
+      ],
+      "LW": [
+       19.3,
+       65.1
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       49.4,
+       60.6
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       22,
+       17
+      ],
+      "f3": [
+       37,
+       14
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       43,
+       37
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       17.8,
+       61.7
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       40,
+       62
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "num": "03",
+   "core": true,
+   "phase": "Attack",
+   "name": "Forwards: bunch & break",
+   "trigger": "Ball with a half back, forwards waiting for the pass up the line.",
+   "why": "Three forwards starting deep and close together drag their defenders into a bunch. That leaves space out wide — if the run into it is timed with the ball.",
+   "zones": [
+    {
+     "k": "box",
+     "x0": 34.2,
+     "x1": 54.2,
+     "y0": 51.7,
+     "y1": 74.5,
+     "label": "CREATED SPACE"
+    }
+   ],
+   "points": [
+    "Start deep and together; break late into key areas.",
+    "Time your run so you and your defender don’t arrive before the ball.",
+    "Use your body: move your defender, block them from the space, or get ball side if they mark the space."
+   ],
+   "mistakes": [
+    "Forwards flat against their back line — no space to break into.",
+    "Running early and dragging your defender into the space."
+   ],
+   "drill": "Three forwards vs three defenders from halfway, feeder on the right half back position. Forwards start bunched; on the feeder’s first touch one breaks into a coned space box. Ball arrives first = point.",
+   "jobs": {
+    "RW": "Break into the space as the RB looks up.",
+    "CF": "Start deep; run into the circle late.",
+    "LW": "Stay with the bunch, then attack the far post.",
+    "RB": "Look up, play it into the space early."
+   },
+   "sources": {
+    "status": "club",
+    "from": [
+     {
+      "text": "Forwards start deeper, stay together to bunch defenders, then break into key areas; time the run so you don’t arrive before the ball; use your body on the defender.",
+      "refs": [
+       "club"
+      ]
+     },
+     {
+      "text": "The same forward principle appears in Kuijper’s outletting notes.",
+      "refs": [
+       "kuijper"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Positions traced from the club slides. Labels mapped to the rest of the app: SW → RCH, CB → LCH, LF/RF → LW/RW.",
+     "Step-by-step order, opposition movement and the drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Forwards start a little deeper and stay together — that bunches their defenders and opens space out wide.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       35.9,
+       33.4
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       30.9,
+       64.2
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       40.9,
+       33.9
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       33.7,
+       61.1
+      ]
+     }
+    },
+    {
+     "caption": "Timing: RW breaks into the space as the RB looks up — not before. You and your defender mustn’t arrive before the ball.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       35.9,
+       33.4
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       49.4,
+       60.6
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       40.9,
+       33.9
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       39,
+       61
+      ]
+     }
+    },
+    {
+     "caption": "RB plays it up the line into the space.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       35.9,
+       33.4
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       49.4,
+       60.6
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       40.9,
+       33.9
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ],
+      "d4": [
+       39,
+       61
+      ]
+     }
+    },
+    {
+     "caption": "RW drives at the circle. CF and LW run in — move your defender, block them from the space with your body.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       35.9,
+       33.4
+      ],
+      "LW": [
+       37,
+       86
+      ],
+      "CF": [
+       27.6,
+       81.5
+      ],
+      "RW": [
+       45.4,
+       84
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       40.9,
+       33.9
+      ],
+      "d1": [
+       29,
+       79
+      ],
+      "d2": [
+       34,
+       83
+      ],
+      "d3": [
+       32,
+       77
+      ],
+      "d4": [
+       43,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "Across to the CF. If they mark the space rather than you, get ball side of them.",
+     "ballHolder": "CF",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       37.9
+      ],
+      "CM": [
+       21.3,
+       30.8
+      ],
+      "RM": [
+       35.9,
+       33.4
+      ],
+      "LW": [
+       37,
+       86
+      ],
+      "CF": [
+       27.6,
+       81.5
+      ],
+      "RW": [
+       45.4,
+       84
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       21.6,
+       34.5
+      ],
+      "m3": [
+       40.9,
+       33.9
+      ],
+      "d1": [
+       29,
+       79
+      ],
+      "d2": [
+       34,
+       83
+      ],
+      "d3": [
+       32,
+       77
+      ],
+      "d4": [
+       43,
+       80
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "num": "04",
+   "core": true,
+   "phase": "Progress",
+   "name": "Back to goal: set & go",
+   "trigger": "A forward or mid receives in midfield with their back to goal.",
+   "why": "Receiving with your back to goal, turning into the defender hands them the ball. A first touch to the side moves them, and playing the way you face keeps us going forward.",
+   "zones": [],
+   "points": [
+    "Back to goal: first touch one side to move the defender.",
+    "Don’t turn into them unless you’ve made space and are out of reach.",
+    "Play the way you’re facing — ideally to a player coming through who can see forward."
+   ],
+   "mistakes": [
+    "Turning into the defender — it makes it easy for them to steal it back.",
+    "No one coming through, so the receiver has nowhere to play."
+   ],
+   "drill": "Channel 3v1+1: feeder plays into a target with a defender on their back; target sets to a midfielder arriving, who plays forward into a runner. Turn only if the defender is beaten by the first touch.",
+   "jobs": {
+    "RW": "Show short; first touch to the side; play the way you face.",
+    "CM": "Come through onto the lay-off, facing forward.",
+    "LW": "Run into the space behind.",
+    "LM": "Push up as the wide option."
+   },
+   "sources": {
+    "status": "club",
+    "from": [
+     {
+      "text": "Back to goal: first touch one side, don’t turn into the defender, play the way you face to someone coming through, or drive for a 2v1.",
+      "refs": [
+       "club"
+      ]
+     },
+     {
+      "text": "Receive dynamically, on the half-turn, to win a yard of separation.",
+      "refs": [
+       "ths_press"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Positions traced from the club slides. Labels mapped to the rest of the app: SW → RCH, CB → LCH, LF/RF → LW/RW.",
+     "Step-by-step order, opposition movement and the drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "RW shows short into midfield, marker on their back.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       11.7,
+       35
+      ],
+      "CM": [
+       27.6,
+       35
+      ],
+      "RM": [
+       42.5,
+       33.9
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       50,
+       50
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       27.9,
+       38.9
+      ],
+      "m3": [
+       42,
+       37.4
+      ],
+      "r1": [
+       49.9,
+       55
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ]
+     }
+    },
+    {
+     "caption": "RB plays up the line into the RW’s feet — back to goal.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       11.7,
+       35
+      ],
+      "CM": [
+       27.6,
+       35
+      ],
+      "RM": [
+       42.5,
+       33.9
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       50.1,
+       52.8
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       27.9,
+       38.9
+      ],
+      "m3": [
+       42,
+       37.4
+      ],
+      "r1": [
+       49.9,
+       55.6
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ]
+     }
+    },
+    {
+     "caption": "First touch one side to get the defender moving. Only turn if you’re out of their reach — unless you’re 100% sure, don’t.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       48.1
+      ],
+      "CM": [
+       32,
+       42.8
+      ],
+      "RM": [
+       42.5,
+       33.9
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       47,
+       52
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       27.9,
+       38.9
+      ],
+      "m3": [
+       42,
+       37.4
+      ],
+      "r1": [
+       47.5,
+       54.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ]
+     }
+    },
+    {
+     "caption": "Play in the direction you’re facing — to the CM coming through, who can see forward and to the side.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       48.1
+      ],
+      "CM": [
+       33.7,
+       45.8
+      ],
+      "RM": [
+       42.5,
+       33.9
+      ],
+      "LW": [
+       23.5,
+       65.3
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       47,
+       52
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       27.9,
+       38.9
+      ],
+      "m3": [
+       42,
+       37.4
+      ],
+      "r1": [
+       47.5,
+       54.8
+      ],
+      "d1": [
+       31.7,
+       67.7
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ]
+     }
+    },
+    {
+     "caption": "CM plays forward into the LW’s run — or left to the LM, or drives to make a 2v1.",
+     "ballHolder": "LW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5.1,
+       20.2
+      ],
+      "LCH": [
+       19.4,
+       7.6
+      ],
+      "RCH": [
+       40.1,
+       7.2
+      ],
+      "RB": [
+       51.8,
+       24.5
+      ],
+      "LM": [
+       10.9,
+       48.1
+      ],
+      "CM": [
+       33.7,
+       45.8
+      ],
+      "RM": [
+       42.5,
+       33.9
+      ],
+      "LW": [
+       46.2,
+       74.7
+      ],
+      "CF": [
+       27.9,
+       52.5
+      ],
+      "RW": [
+       47,
+       52
+      ]
+     },
+     "opp": {
+      "f1": [
+       10.9,
+       24.1
+      ],
+      "f2": [
+       24.1,
+       25.1
+      ],
+      "f3": [
+       30,
+       20.9
+      ],
+      "m1": [
+       14.1,
+       37.1
+      ],
+      "m2": [
+       27.9,
+       38.9
+      ],
+      "m3": [
+       42,
+       37.4
+      ],
+      "r1": [
+       47.5,
+       54.8
+      ],
+      "d1": [
+       40,
+       71
+      ],
+      "d2": [
+       21.9,
+       61.9
+      ],
+      "d3": [
+       28.5,
+       58.8
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "num": "05",
+   "core": true,
+   "phase": "Build",
+   "name": "Shape on a 16",
+   "trigger": "We have a 16 or a free hit in our own 23.",
+   "why": "A 16 is the one moment of calm we get. Use it to set one more of us than their first wave of pressers, with an inside option ready, so the press has nothing to trigger on.",
+   "zones": [],
+   "points": [
+    "Set the count first: one more of us than their first wave of pressers before the ball goes.",
+    "Three options on every 16 — wide, short inside, and the switch.",
+    "Receive on the move and on the half-turn, so your marker never arrives with the ball."
+   ],
+   "mistakes": [
+    "Taking it quickly before the spare player is in place — that’s taking it into the trap.",
+    "A lone half back on the sideline with no inside option — exactly what the press is waiting for."
+   ],
+   "drill": "Outletting rondo (Sport Session Planner): centre halves, CM and half backs keep the ball and move it from centre half to half back; 2–3 defenders block the line and collapse on balls played inside. Reset to the centre half each time. Know your next action; scan.",
+   "jobs": {
+    "RCH": "Takes the 16. Look long first, then short.",
+    "CM": "Drop between the centre halves — be the third point of the triangle.",
+    "RB": "Stay wide and high. Open body to the pitch.",
+    "RW": "Start deep with the other forwards; break to the line on the cue."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "Half backs are the outlet on 16s and free hits; one centre half distributes.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Use the calm of a restart to set a plus-one behind the ball (a dropping player or the keeper as the spare) before you release it.",
+      "refs": [
+       "ths_press",
+       "ths_build"
+      ]
+     },
+     {
+      "text": "A press hunts four triggers: a pass to the sideline, a backwards pass, a receiver with their back to goal, and a poor reception.",
+      "refs": [
+       "ths_press"
+      ]
+     },
+     {
+      "text": "Keep an inside option alive so you are never forced down the line.",
+      "refs": [
+       "ths_press"
+      ]
+     },
+     {
+      "text": "Outlet patterns: into the DM then to the half back; or straight to the half back, then down the line.",
+      "refs": [
+       "ssp_out"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The CM dropping between the centre halves, and all exact positions."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "16 on the right. Centre halves split either side of the circle; half backs high and wide, touching the sidelines.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       4,
+       27
+      ],
+      "LCH": [
+       18,
+       10
+      ],
+      "RCH": [
+       37,
+       14.6
+      ],
+      "RB": [
+       52,
+       29
+      ],
+      "LM": [
+       12,
+       42
+      ],
+      "CM": [
+       27.5,
+       27
+      ],
+      "RM": [
+       43,
+       44
+      ],
+      "LW": [
+       10,
+       58
+      ],
+      "CF": [
+       27.5,
+       60
+      ],
+      "RW": [
+       45,
+       58
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       24
+      ],
+      "a2": [
+       33,
+       22
+      ],
+      "a3": [
+       44,
+       30
+      ],
+      "a4": [
+       27,
+       36
+      ]
+     }
+    },
+    {
+     "caption": "CM drops between the centre halves to make a triangle. Forwards start deep and together.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       4,
+       27
+      ],
+      "LCH": [
+       18,
+       10
+      ],
+      "RCH": [
+       37,
+       14.6
+      ],
+      "RB": [
+       52,
+       29
+      ],
+      "LM": [
+       12,
+       42
+      ],
+      "CM": [
+       27,
+       19
+      ],
+      "RM": [
+       43,
+       44
+      ],
+      "LW": [
+       18,
+       55
+      ],
+      "CF": [
+       27.5,
+       57
+      ],
+      "RW": [
+       37,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       24
+      ],
+      "a2": [
+       33,
+       22
+      ],
+      "a3": [
+       44,
+       30
+      ],
+      "a4": [
+       28,
+       25
+      ]
+     }
+    },
+    {
+     "caption": "Three outlets: half back wide, CM short, or the switch. Pick the free one — here, the RB.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       4,
+       27
+      ],
+      "LCH": [
+       18,
+       10
+      ],
+      "RCH": [
+       37,
+       14.6
+      ],
+      "RB": [
+       51,
+       32
+      ],
+      "LM": [
+       12,
+       42
+      ],
+      "CM": [
+       27,
+       19
+      ],
+      "RM": [
+       43,
+       44
+      ],
+      "LW": [
+       18,
+       55
+      ],
+      "CF": [
+       27.5,
+       57
+      ],
+      "RW": [
+       37,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       24
+      ],
+      "a2": [
+       33,
+       22
+      ],
+      "a3": [
+       44,
+       30
+      ],
+      "a4": [
+       28,
+       25
+      ]
+     }
+    },
+    {
+     "caption": "RW breaks out of the bunch to the line. RB plays it early, before the press arrives.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       4,
+       27
+      ],
+      "LCH": [
+       18,
+       10
+      ],
+      "RCH": [
+       37,
+       14.6
+      ],
+      "RB": [
+       51,
+       34
+      ],
+      "LM": [
+       12,
+       42
+      ],
+      "CM": [
+       27,
+       19
+      ],
+      "RM": [
+       43,
+       44
+      ],
+      "LW": [
+       18,
+       55
+      ],
+      "CF": [
+       27.5,
+       57
+      ],
+      "RW": [
+       50,
+       48
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       24
+      ],
+      "a2": [
+       33,
+       22
+      ],
+      "a3": [
+       47,
+       33
+      ],
+      "a4": [
+       28,
+       25
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "num": "06",
+   "core": true,
+   "phase": "Build",
+   "name": "Switch & stretch",
+   "trigger": "Their press has loaded up on our ball side.",
+   "why": "Drawing their press to one side leaves space on the other. A fast, flat switch beats their shift; a slow one just drags them across with it.",
+   "zones": [],
+   "points": [
+    "Draw them in first, then switch.",
+    "Switch fast: hard, flat and early.",
+    "Look for the furthest pass that’s on before the nearest."
+   ],
+   "mistakes": [
+    "Slow, square passing across the back — it gives the press time and invites the sideline trigger.",
+    "Lofting it across — keep it flat and hard."
+   ],
+   "drill": "Stack or switch (Sport Session Planner): build out against a press. Stack players on one side, leave space on the other; play short through the stack or long into the open channel. If you switch, switch quickly. Score by getting into their half through a half back.",
+   "jobs": {
+    "RCH": "Receive and move it on in two touches.",
+    "LCH": "Hard, flat pass to the LB — first time if it’s on.",
+    "LB": "Get high and wide early. Look up the line.",
+    "LW": "Start in the bunch; break to the line as the LB receives."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "Move it across the back to shift their forwards; ball pace makes space; do it from both sides.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Stack one side and leave space on the other: play short through the stack or long down the open channel.",
+      "refs": [
+       "ssp_out"
+      ]
+     },
+     {
+      "text": "If you switch, switch quickly and beat the press to the space — don’t delay.",
+      "refs": [
+       "ssp_out"
+      ]
+     },
+     {
+      "text": "Attract pressure deep to create space higher up; look for the furthest pass.",
+      "refs": [
+       "ht_out"
+      ]
+     },
+     {
+      "text": "Square passes across a flat back line invite the sideline trigger; diagonals let you play between the lines.",
+      "refs": [
+       "ths_press"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Exact positions and the LW’s break timing."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Ball with our RB. Their press is loaded on our right.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       12
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       50,
+       26
+      ],
+      "LM": [
+       14,
+       40
+      ],
+      "CM": [
+       27.5,
+       34
+      ],
+      "RM": [
+       40,
+       40
+      ],
+      "LW": [
+       20,
+       55
+      ],
+      "CF": [
+       27.5,
+       58
+      ],
+      "RW": [
+       35,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       45,
+       32
+      ],
+      "a2": [
+       34,
+       24
+      ],
+      "a3": [
+       22,
+       28
+      ],
+      "a4": [
+       40,
+       44
+      ],
+      "a5": [
+       27,
+       45
+      ],
+      "a6": [
+       14,
+       46
+      ]
+     }
+    },
+    {
+     "caption": "Back to the RCH, who opens the body as it arrives.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       12
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       47,
+       22
+      ],
+      "LM": [
+       14,
+       40
+      ],
+      "CM": [
+       27.5,
+       34
+      ],
+      "RM": [
+       40,
+       40
+      ],
+      "LW": [
+       20,
+       55
+      ],
+      "CF": [
+       27.5,
+       58
+      ],
+      "RW": [
+       35,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       41,
+       20
+      ],
+      "a2": [
+       34,
+       24
+      ],
+      "a3": [
+       22,
+       28
+      ],
+      "a4": [
+       40,
+       44
+      ],
+      "a5": [
+       27,
+       45
+      ],
+      "a6": [
+       14,
+       46
+      ]
+     }
+    },
+    {
+     "caption": "Fast, flat pass across to the LCH. Ball pace beats their legs.",
+     "ballHolder": "LCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       12
+      ],
+      "RCH": [
+       36,
+       12
+      ],
+      "RB": [
+       47,
+       22
+      ],
+      "LM": [
+       14,
+       40
+      ],
+      "CM": [
+       27.5,
+       34
+      ],
+      "RM": [
+       40,
+       40
+      ],
+      "LW": [
+       20,
+       55
+      ],
+      "CF": [
+       27.5,
+       58
+      ],
+      "RW": [
+       35,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       37,
+       18
+      ],
+      "a2": [
+       27,
+       18
+      ],
+      "a3": [
+       17,
+       22
+      ],
+      "a4": [
+       40,
+       44
+      ],
+      "a5": [
+       27,
+       45
+      ],
+      "a6": [
+       14,
+       46
+      ]
+     }
+    },
+    {
+     "caption": "LB receives high and wide — the press is now a pass behind.",
+     "ballHolder": "LB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5,
+       30
+      ],
+      "LCH": [
+       19,
+       12
+      ],
+      "RCH": [
+       36,
+       12
+      ],
+      "RB": [
+       47,
+       22
+      ],
+      "LM": [
+       14,
+       40
+      ],
+      "CM": [
+       27.5,
+       34
+      ],
+      "RM": [
+       40,
+       40
+      ],
+      "LW": [
+       20,
+       55
+      ],
+      "CF": [
+       27.5,
+       58
+      ],
+      "RW": [
+       35,
+       55
+      ]
+     },
+     "opp": {
+      "a1": [
+       37,
+       18
+      ],
+      "a2": [
+       27,
+       18
+      ],
+      "a3": [
+       11,
+       27
+      ],
+      "a4": [
+       40,
+       44
+      ],
+      "a5": [
+       27,
+       45
+      ],
+      "a6": [
+       11,
+       44
+      ]
+     }
+    },
+    {
+     "caption": "LW breaks out of the bunch onto the line. CF and RW pull away to make room.",
+     "ballHolder": "LW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       5,
+       30
+      ],
+      "LCH": [
+       19,
+       12
+      ],
+      "RCH": [
+       36,
+       12
+      ],
+      "RB": [
+       47,
+       22
+      ],
+      "LM": [
+       14,
+       40
+      ],
+      "CM": [
+       27.5,
+       34
+      ],
+      "RM": [
+       40,
+       40
+      ],
+      "LW": [
+       5,
+       52
+      ],
+      "CF": [
+       33,
+       62
+      ],
+      "RW": [
+       41,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       37,
+       18
+      ],
+      "a2": [
+       27,
+       18
+      ],
+      "a3": [
+       11,
+       27
+      ],
+      "a4": [
+       40,
+       44
+      ],
+      "a5": [
+       27,
+       45
+      ],
+      "a6": [
+       9,
+       46
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "num": "07",
+   "core": false,
+   "phase": "Build",
+   "name": "Post-up & bounce",
+   "trigger": "LCH on the ball with the CM free to show short.",
+   "why": "Every pass goes to a player moving towards the ball, so each receiver arrives on the move. The one-two takes their presser out of the game, and late runs into the circle are much harder to pick up.",
+   "zones": [
+    {
+     "k": "box",
+     "x0": 3,
+     "x1": 20,
+     "y0": 44,
+     "y1": 55,
+     "label": "POST-UP BOX"
+    }
+   ],
+   "points": [
+    "Post-ups are short, sharp and towards the ball.",
+    "Two touches max from the LB — the box is the cue.",
+    "At the baseline, pick one of three: top of the D, penalty spot, or flat behind the keeper."
+   ],
+   "mistakes": [
+    "CM drifting away — no angle for the one-two.",
+    "RW arriving at the spot before the ball has gone wide."
+   ],
+   "drill": "Baseline run (hockeytraining.co.uk): pass into a player at the top of the D (soft defender), who returns it into the passer’s run to the baseline. Baseline player chooses: square to the top of the D, through cones to the penalty spot, or flat behind the keeper.",
+   "jobs": {
+    "LCH": "A — start it, step up for the return.",
+    "CM": "B — post up, one touch back.",
+    "LB": "C — two touches max, into the box.",
+    "LW": "D — post up into the box, lay it off.",
+    "CF": "E — baseline run.",
+    "RW": "F — penalty-spot run."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "The A–F pattern: post-up, one-two, quick to the half back, two touches into the box, baseline run, then cut-back or penalty-spot finish.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Bounce in and out of the DM, then shift to the half back.",
+      "refs": [
+       "ssp_out"
+      ]
+     },
+     {
+      "text": "Find the third man.",
+      "refs": [
+       "ht_out"
+      ]
+     },
+     {
+      "text": "From the baseline the options are: square to the top of the D, through to the penalty spot, or flat across behind the keeper.",
+      "refs": [
+       "ht_base"
+      ]
+     },
+     {
+      "text": "The second player in the D is often the one who gets the deflection.",
+      "refs": [
+       "ths_tan"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Which positions A–F are — the source only uses letters."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "LCH (A) on the ball. CM (B) ready to post up.",
+     "ballHolder": "LCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       18,
+       12
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       27.5,
+       30
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       24
+      ],
+      "a2": [
+       14,
+       22
+      ],
+      "a3": [
+       22,
+       40
+      ],
+      "a4": [
+       19,
+       70
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "CM posts up short and receives.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       18,
+       12
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       22,
+       21
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       14,
+       22
+      ],
+      "a3": [
+       22,
+       40
+      ],
+      "a4": [
+       19,
+       70
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "One-two: straight back to the LCH, who has stepped up.",
+     "ballHolder": "LCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       16
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       24,
+       27
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       16,
+       20
+      ],
+      "a3": [
+       22,
+       40
+      ],
+      "a4": [
+       19,
+       70
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "LCH moves it quickly to the LB (C) before the press resets.",
+     "ballHolder": "LB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       6,
+       32
+      ],
+      "LCH": [
+       19,
+       16
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       24,
+       27
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       17,
+       18
+      ],
+      "a3": [
+       22,
+       40
+      ],
+      "a4": [
+       19,
+       70
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "Two touches max: LB plays into the box. LW (D) posts up to meet it.",
+     "ballHolder": "LW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       6,
+       32
+      ],
+      "LCH": [
+       19,
+       16
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       24,
+       27
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       11,
+       49
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       17,
+       18
+      ],
+      "a3": [
+       17,
+       44
+      ],
+      "a4": [
+       19,
+       70
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "LW lays it into the CF (E) on a baseline run.",
+     "ballHolder": "CF",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       6,
+       32
+      ],
+      "LCH": [
+       19,
+       16
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       24,
+       27
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       13,
+       53
+      ],
+      "CF": [
+       13,
+       84
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       17,
+       18
+      ],
+      "a3": [
+       17,
+       44
+      ],
+      "a4": [
+       17,
+       80
+      ],
+      "a5": [
+       31,
+       72
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    },
+    {
+     "caption": "CF’s choice: cut back to the LW at the top of the circle, or across to the RW (F) on the penalty spot.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       6,
+       32
+      ],
+      "LCH": [
+       19,
+       16
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       24,
+       27
+      ],
+      "RM": [
+       42,
+       40
+      ],
+      "LW": [
+       22,
+       75
+      ],
+      "CF": [
+       13,
+       84
+      ],
+      "RW": [
+       27.5,
+       85
+      ]
+     },
+     "opp": {
+      "a1": [
+       24,
+       25
+      ],
+      "a2": [
+       17,
+       18
+      ],
+      "a3": [
+       17,
+       44
+      ],
+      "a4": [
+       17,
+       80
+      ],
+      "a5": [
+       31,
+       79
+      ],
+      "a6": [
+       38,
+       76
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "num": "08",
+   "core": true,
+   "phase": "Progress",
+   "name": "Roll-out to the half back",
+   "trigger": "CM marked from behind but with room to roll out.",
+   "why": "Their marker sits tight on our CM to stop the turn. A strong roll-out away from pressure turns that tight marking against them and opens the channel for the half back.",
+   "zones": [],
+   "points": [
+    "If the roll-out isn’t on, play it straight back — no hero turns.",
+    "Half back moves as the CM turns, not after.",
+    "Forwards read where the pass is going and post up for it."
+   ],
+   "mistakes": [
+    "Rolling into pressure instead of away from it.",
+    "RB and RW on the same line — no angle for the pass."
+   ],
+   "drill": "4v2 rondo in a 20×20 with a half back gate on each side. CM must roll out before the ball can go wide.",
+   "jobs": {
+    "CM": "Post up, roll out strong, eyes up.",
+    "RB": "Move up the line as the CM turns.",
+    "RM": "Show infield to drag your marker.",
+    "RW": "Post up on the line."
+   },
+   "sources": {
+    "status": "adapt",
+    "from": [
+     {
+      "text": "The central player posts up, then plays it straight back or rolls out strongly to the half back, who goes infield or down the line.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Pattern: into the DM, who rolls and plays direct to the half back or wide mid.",
+      "refs": [
+       "ssp_out"
+      ]
+     },
+     {
+      "text": "Receive dynamically: move as the ball travels, take it on the half-turn and win a yard of separation.",
+      "refs": [
+       "ths_press",
+       "ths_build"
+      ]
+     },
+     {
+      "text": "Know your next action and scan before you receive.",
+      "refs": [
+       "ssp_out"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The RM pulling a marker infield to open the line.",
+     "The rondo drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "RCH on the ball. CM shows centrally.",
+     "ballHolder": "RCH",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       27.5,
+       30
+      ],
+      "RM": [
+       44,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       30,
+       34
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       46,
+       41
+      ],
+      "a4": [
+       48,
+       58
+      ]
+     }
+    },
+    {
+     "caption": "CM posts up into the gap and receives, marker on their back.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       30,
+       22
+      ],
+      "RM": [
+       44,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       30,
+       25.5
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       46,
+       41
+      ],
+      "a4": [
+       48,
+       58
+      ]
+     }
+    },
+    {
+     "caption": "Strong roll-out to the right — shield it, eyes up. RB moves up the line.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       50,
+       32
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       37,
+       26
+      ],
+      "RM": [
+       44,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       28.5
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       46,
+       41
+      ],
+      "a4": [
+       48,
+       58
+      ]
+     }
+    },
+    {
+     "caption": "Into the RB on the move.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       51,
+       35
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       37,
+       26
+      ],
+      "RM": [
+       44,
+       40
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       46,
+       60
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       28.5
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       46,
+       41
+      ],
+      "a4": [
+       48,
+       58
+      ]
+     }
+    },
+    {
+     "caption": "RB has two options: infield to the RM, or down the line to the RW posting up.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       51,
+       35
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       37,
+       26
+      ],
+      "RM": [
+       36,
+       45
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       51,
+       52
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       28.5
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       39,
+       46
+      ],
+      "a4": [
+       48,
+       58
+      ]
+     }
+    },
+    {
+     "caption": "RM’s marker followed infield, so the line is on. RB plays to the RW.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       51,
+       35
+      ],
+      "LM": [
+       13,
+       40
+      ],
+      "CM": [
+       37,
+       26
+      ],
+      "RM": [
+       36,
+       45
+      ],
+      "LW": [
+       9,
+       60
+      ],
+      "CF": [
+       27.5,
+       64
+      ],
+      "RW": [
+       51,
+       54
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       28.5
+      ],
+      "a2": [
+       40,
+       22
+      ],
+      "a3": [
+       39,
+       46
+      ],
+      "a4": [
+       48,
+       59
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "num": "09",
+   "core": true,
+   "phase": "Progress",
+   "name": "Get ahead",
+   "trigger": "Ball in midfield, receiver facing forward.",
+   "why": "Defenders track the ball, not the runners behind it. When the passer keeps running, we arrive in their half with more players than they can mark.",
+   "zones": [],
+   "points": [
+    "Forward if it’s on. If not, carry to commit a defender. If not, short and sideways to reopen a lane. Only then go back.",
+    "The passer re-leads instantly.",
+    "Arrive in waves: one gives depth, one gives width, one stays as cover."
+   ],
+   "mistakes": [
+    "Everyone runs forward — nobody left as cover for the brave pass.",
+    "Support arriving late or on the wrong shoulder, so the second pass dies."
+   ],
+   "drill": "4v4 diamond (Sport Session Planner, Attacking Principles): small-unit possession; the passer must re-lead instantly. Progress to 3v2 attacks on goal: forward, first, fast.",
+   "jobs": {
+    "CF": "Post up, set it first time.",
+    "LM": "Arrive onto the lay-off.",
+    "RM": "Run beyond as soon as the CF receives.",
+    "CM": "Support behind — be the safe pass."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "Midfield should get ahead, always be a passing option, and bridge the gap to the forwards.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "The first pass escapes the press; the second pass is the real exit.",
+      "refs": [
+       "ths_press",
+       "ths_build"
+      ]
+     },
+     {
+      "text": "Decision script: forward if it’s on; if not, carry to commit a defender; if not, short lateral to reopen a lane; only then go back.",
+      "refs": [
+       "ths_press"
+      ]
+     },
+     {
+      "text": "Support arrives in waves: one for depth, one for width, one holding as cover.",
+      "refs": [
+       "ths_press"
+      ]
+     },
+     {
+      "text": "Forward, first, fast. See a pass, give a pass, support the pass — the passer re-leads instantly.",
+      "refs": [
+       "ssp_att"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The CF post-up / lay-off sequence and exact positions."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "CM on the ball at halfway, facing forward.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       15,
+       44
+      ],
+      "CM": [
+       27.5,
+       40
+      ],
+      "RM": [
+       40,
+       44
+      ],
+      "LW": [
+       10,
+       64
+      ],
+      "CF": [
+       27.5,
+       66
+      ],
+      "RW": [
+       45,
+       64
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       57
+      ],
+      "a2": [
+       17,
+       49
+      ],
+      "a3": [
+       36,
+       51
+      ],
+      "a4": [
+       27,
+       72
+      ]
+     }
+    },
+    {
+     "caption": "CF posts up — ball into feet.",
+     "ballHolder": "CF",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       15,
+       44
+      ],
+      "CM": [
+       27.5,
+       40
+      ],
+      "RM": [
+       40,
+       44
+      ],
+      "LW": [
+       10,
+       64
+      ],
+      "CF": [
+       27,
+       56
+      ],
+      "RW": [
+       45,
+       64
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       57
+      ],
+      "a2": [
+       17,
+       49
+      ],
+      "a3": [
+       36,
+       51
+      ],
+      "a4": [
+       27,
+       60
+      ]
+     }
+    },
+    {
+     "caption": "CF lays off to the arriving LM. RM and CM are already running past the ball.",
+     "ballHolder": "LM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       20,
+       52
+      ],
+      "CM": [
+       28,
+       47
+      ],
+      "RM": [
+       40,
+       62
+      ],
+      "LW": [
+       10,
+       64
+      ],
+      "CF": [
+       27,
+       56
+      ],
+      "RW": [
+       45,
+       64
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       57
+      ],
+      "a2": [
+       17,
+       48
+      ],
+      "a3": [
+       36,
+       51
+      ],
+      "a4": [
+       27,
+       60
+      ]
+     }
+    },
+    {
+     "caption": "LM plays early into the RM’s run. Midfield overtakes the ball.",
+     "ballHolder": "RM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       7,
+       24
+      ],
+      "LCH": [
+       19,
+       13
+      ],
+      "RCH": [
+       36,
+       13
+      ],
+      "RB": [
+       48,
+       24
+      ],
+      "LM": [
+       20,
+       52
+      ],
+      "CM": [
+       28,
+       47
+      ],
+      "RM": [
+       42,
+       71
+      ],
+      "LW": [
+       10,
+       64
+      ],
+      "CF": [
+       24,
+       64
+      ],
+      "RW": [
+       50,
+       73
+      ]
+     },
+     "opp": {
+      "a1": [
+       34,
+       57
+      ],
+      "a2": [
+       17,
+       48
+      ],
+      "a3": [
+       39,
+       64
+      ],
+      "a4": [
+       27,
+       60
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "num": "10",
+   "core": false,
+   "phase": "Attack",
+   "name": "Long corner",
+   "trigger": "Long corner to us, taken on their 23m line.",
+   "why": "Their defence is set but pulled to one side. A quick, early ball creates a circle entry before they organise — and an entry is where penalty corners and circle free hits come from.",
+   "zones": [],
+   "points": [
+    "Look quick first: if the circle is open, take it fast and skip the routine.",
+    "Know the four targets: a clean entry, a shot, a penalty corner, or a circle free hit.",
+    "Two in the D: the second player is often the one who gets the deflection."
+   ],
+   "mistakes": [
+    "Walking into position and letting their defence set.",
+    "Forcing the routine when the space is elsewhere — the back pass away from the crowd is a valid option."
+   ],
+   "drill": "Congested half-pitch games, so long corners and circle free hits come up unscripted (Cheesman, via The Hockey Site). Then walk the pattern unopposed on both sides.",
+   "jobs": {
+    "RB": "Take it. Into the RW’s feet, or infield to the RM if the RW is tight.",
+    "RW": "Check short, receive, drive at the baseline.",
+    "CF": "Attack the near post — stick on the ground.",
+    "LW": "Arrive late at the penalty spot.",
+    "RM": "Second option infield; then stay at the top to stop the counter."
+   },
+   "sources": {
+    "status": "adapt",
+    "from": [
+     {
+      "text": "Attack targets at a long corner: a quality circle entry, a goal chance, a penalty corner, or a circle free hit.",
+      "refs": [
+       "ths_lc"
+      ]
+     },
+     {
+      "text": "If the circle is open, take it quickly and skip the routine.",
+      "refs": [
+       "ths_lc"
+      ]
+     },
+     {
+      "text": "Options for the taker: pass to an open player, into space, or back away from the crowd. Don’t go in with a fixed plan.",
+      "refs": [
+       "sm_lc"
+      ]
+     },
+     {
+      "text": "Most sides under-invest in long corners; the second player in the D often gets the deflection.",
+      "refs": [
+       "ths_tan"
+      ]
+     },
+     {
+      "text": "Half backs wide, with the option down the line or into the circle.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Restart on the 23m line, in line with where the ball crossed the back-line.",
+      "refs": [
+       "fih"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The exact pattern: RW checking short, driving the baseline, near-post and spot runs."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Long corner on the right, on their 23. RB takes. Forwards set inside the 23; mids hold the top.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       54
+      ],
+      "LCH": [
+       20,
+       44
+      ],
+      "RCH": [
+       36,
+       46
+      ],
+      "RB": [
+       54.5,
+       68.5
+      ],
+      "LM": [
+       14,
+       62
+      ],
+      "CM": [
+       28,
+       60
+      ],
+      "RM": [
+       42,
+       64
+      ],
+      "LW": [
+       18,
+       78
+      ],
+      "CF": [
+       31,
+       80
+      ],
+      "RW": [
+       50,
+       79
+      ]
+     },
+     "opp": {
+      "d1": [
+       48,
+       77
+      ],
+      "d2": [
+       44,
+       82
+      ],
+      "d3": [
+       31,
+       84
+      ],
+      "d4": [
+       20,
+       82
+      ],
+      "d5": [
+       40,
+       67
+      ],
+      "d6": [
+       27,
+       64
+      ]
+     }
+    },
+    {
+     "caption": "RW checks short towards the ball, pulling their marker up. RM shows infield as the second option.",
+     "ballHolder": "RB",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       54
+      ],
+      "LCH": [
+       20,
+       44
+      ],
+      "RCH": [
+       36,
+       46
+      ],
+      "RB": [
+       54.5,
+       68.5
+      ],
+      "LM": [
+       14,
+       62
+      ],
+      "CM": [
+       28,
+       60
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       18,
+       78
+      ],
+      "CF": [
+       31,
+       80
+      ],
+      "RW": [
+       51,
+       73
+      ]
+     },
+     "opp": {
+      "d1": [
+       49,
+       74
+      ],
+      "d2": [
+       44,
+       82
+      ],
+      "d3": [
+       31,
+       84
+      ],
+      "d4": [
+       20,
+       82
+      ],
+      "d5": [
+       42,
+       69
+      ],
+      "d6": [
+       27,
+       64
+      ]
+     }
+    },
+    {
+     "caption": "RB plays into the RW’s feet.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       54
+      ],
+      "LCH": [
+       20,
+       44
+      ],
+      "RCH": [
+       36,
+       46
+      ],
+      "RB": [
+       54.5,
+       68.5
+      ],
+      "LM": [
+       14,
+       62
+      ],
+      "CM": [
+       28,
+       60
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       18,
+       78
+      ],
+      "CF": [
+       31,
+       80
+      ],
+      "RW": [
+       51,
+       74
+      ]
+     },
+     "opp": {
+      "d1": [
+       49,
+       74
+      ],
+      "d2": [
+       44,
+       82
+      ],
+      "d3": [
+       31,
+       84
+      ],
+      "d4": [
+       20,
+       82
+      ],
+      "d5": [
+       42,
+       69
+      ],
+      "d6": [
+       27,
+       64
+      ]
+     }
+    },
+    {
+     "caption": "RW drives at the baseline, staying goal-side of the marker. CF attacks the near post, LW heads for the spot.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       54
+      ],
+      "LCH": [
+       20,
+       44
+      ],
+      "RCH": [
+       36,
+       46
+      ],
+      "RB": [
+       54.5,
+       68.5
+      ],
+      "LM": [
+       14,
+       62
+      ],
+      "CM": [
+       28,
+       60
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       27,
+       82
+      ],
+      "CF": [
+       36,
+       85
+      ],
+      "RW": [
+       52,
+       86
+      ]
+     },
+     "opp": {
+      "d1": [
+       50,
+       83
+      ],
+      "d2": [
+       44,
+       82
+      ],
+      "d3": [
+       32,
+       86
+      ],
+      "d4": [
+       20,
+       82
+      ],
+      "d5": [
+       42,
+       69
+      ],
+      "d6": [
+       27,
+       64
+      ]
+     }
+    },
+    {
+     "caption": "Hard and flat across the face: CF at the near post, LW arriving at the spot for anything that runs through.",
+     "ballHolder": "CF",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       54
+      ],
+      "LCH": [
+       20,
+       44
+      ],
+      "RCH": [
+       36,
+       46
+      ],
+      "RB": [
+       54.5,
+       68.5
+      ],
+      "LM": [
+       14,
+       62
+      ],
+      "CM": [
+       28,
+       60
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       27,
+       82
+      ],
+      "CF": [
+       34,
+       87.5
+      ],
+      "RW": [
+       52,
+       86
+      ]
+     },
+     "opp": {
+      "d1": [
+       50,
+       83
+      ],
+      "d2": [
+       44,
+       82
+      ],
+      "d3": [
+       32,
+       86
+      ],
+      "d4": [
+       20,
+       82
+      ],
+      "d5": [
+       42,
+       69
+      ],
+      "d6": [
+       27,
+       64
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "num": "11",
+   "core": true,
+   "phase": "Press",
+   "name": "Forward press",
+   "trigger": "They have the ball at the back.",
+   "why": "Pressing as a unit on a trigger forces their play wide, where the sideline becomes an extra defender. We leave them the line ball and have our half back ready for it.",
+   "zones": [
+    {
+     "k": "line",
+     "y": 62,
+     "label": "PRESS FROM HERE"
+    }
+   ],
+   "points": [
+    "Press on a trigger, together: sideline pass, backwards pass, receiver facing their own goal, or a bad touch.",
+    "Wide forwards start inside and show them outside — all three stick to the same plan.",
+    "If it gets through, sprint back — don’t stay up top."
+   ],
+   "mistakes": [
+    "CF chasing alone — the press works as a line or not at all.",
+    "Wingers diving at the half back and leaving the inside pass open."
+   ],
+   "drill": "Their back four vs our three forwards. Forwards win by turning it over, or forcing it out on the line, within 8 seconds.",
+   "jobs": {
+    "CF": "Sit between the centre halves. Slide on the pass, cut the ball back.",
+    "LW": "Cut the inside ball. Tuck in when it goes away from you.",
+    "RW": "Close the half back on the outside shoulder.",
+    "RB": "Step up and take the line ball."
+   },
+   "sources": {
+    "status": "adapt",
+    "from": [
+     {
+      "text": "The CF works between their centre halves and presses on a bad pass or touch; wide forwards cut the inside ball; a half back covers the line ball.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Central striker leans toward the ball to guide the first pass; outside strikers start inside to force it wide (or outside to funnel it in) — pick one and be consistent.",
+      "refs": [
+       "lead"
+      ]
+     },
+     {
+      "text": "Deny the middle and force play wide, where it is less dangerous.",
+      "refs": [
+       "ths_form"
+      ]
+     },
+     {
+      "text": "Put your players in front of the ball, then decide where you want to direct it.",
+      "refs": [
+       "ht_press"
+      ]
+     },
+     {
+      "text": "Press triggers: pass to the sideline, backwards pass, receiver facing their own goal, bad reception.",
+      "refs": [
+       "ths_press"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The “65%” line — the source doesn’t say if it means pitch position or intensity.",
+     "The 8-second drill."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "They have it at the back. Forwards set; CF sits between their centre halves.",
+     "ballHolder": "a1",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       40
+      ],
+      "LCH": [
+       22,
+       30
+      ],
+      "RCH": [
+       33,
+       32
+      ],
+      "RB": [
+       47,
+       40
+      ],
+      "LM": [
+       16,
+       52
+      ],
+      "CM": [
+       27.5,
+       50
+      ],
+      "RM": [
+       39,
+       52
+      ],
+      "LW": [
+       14,
+       70
+      ],
+      "CF": [
+       27.5,
+       73
+      ],
+      "RW": [
+       41,
+       70
+      ]
+     },
+     "opp": {
+      "a1": [
+       19,
+       80
+      ],
+      "a2": [
+       36,
+       80
+      ],
+      "a3": [
+       6,
+       70
+      ],
+      "a4": [
+       49,
+       70
+      ],
+      "a5": [
+       27,
+       62
+      ],
+      "a6": [
+       13,
+       58
+      ],
+      "a7": [
+       41,
+       59
+      ]
+     }
+    },
+    {
+     "caption": "Ball across to their other centre half. CF slides across, between centre half and half back.",
+     "ballHolder": "a2",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       40
+      ],
+      "LCH": [
+       22,
+       30
+      ],
+      "RCH": [
+       33,
+       32
+      ],
+      "RB": [
+       47,
+       40
+      ],
+      "LM": [
+       16,
+       52
+      ],
+      "CM": [
+       27.5,
+       50
+      ],
+      "RM": [
+       39,
+       52
+      ],
+      "LW": [
+       20,
+       72
+      ],
+      "CF": [
+       34,
+       75
+      ],
+      "RW": [
+       43,
+       69
+      ]
+     },
+     "opp": {
+      "a1": [
+       19,
+       80
+      ],
+      "a2": [
+       36,
+       80
+      ],
+      "a3": [
+       6,
+       70
+      ],
+      "a4": [
+       49,
+       70
+      ],
+      "a5": [
+       27,
+       62
+      ],
+      "a6": [
+       13,
+       58
+      ],
+      "a7": [
+       41,
+       59
+      ]
+     }
+    },
+    {
+     "caption": "Into their half back. RW closes; CF cuts off the pass back; LW tucks in to block the middle.",
+     "ballHolder": "a4",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       40
+      ],
+      "LCH": [
+       22,
+       30
+      ],
+      "RCH": [
+       33,
+       32
+      ],
+      "RB": [
+       47,
+       40
+      ],
+      "LM": [
+       16,
+       52
+      ],
+      "CM": [
+       27.5,
+       50
+      ],
+      "RM": [
+       44,
+       57
+      ],
+      "LW": [
+       25,
+       71
+      ],
+      "CF": [
+       41,
+       76
+      ],
+      "RW": [
+       47,
+       65.5
+      ]
+     },
+     "opp": {
+      "a1": [
+       19,
+       80
+      ],
+      "a2": [
+       36,
+       80
+      ],
+      "a3": [
+       6,
+       70
+      ],
+      "a4": [
+       49,
+       67
+      ],
+      "a5": [
+       27,
+       62
+      ],
+      "a6": [
+       13,
+       58
+      ],
+      "a7": [
+       41,
+       59
+      ]
+     }
+    },
+    {
+     "caption": "Only the line ball is left — and our RB steps up to cover it.",
+     "ballHolder": "a4",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       40
+      ],
+      "LCH": [
+       22,
+       30
+      ],
+      "RCH": [
+       33,
+       32
+      ],
+      "RB": [
+       50,
+       53
+      ],
+      "LM": [
+       16,
+       52
+      ],
+      "CM": [
+       27.5,
+       50
+      ],
+      "RM": [
+       44,
+       57
+      ],
+      "LW": [
+       25,
+       71
+      ],
+      "CF": [
+       41,
+       76
+      ],
+      "RW": [
+       47,
+       65.5
+      ]
+     },
+     "opp": {
+      "a1": [
+       19,
+       80
+      ],
+      "a2": [
+       36,
+       80
+      ],
+      "a3": [
+       6,
+       70
+      ],
+      "a4": [
+       49,
+       67
+      ],
+      "a5": [
+       27,
+       62
+      ],
+      "a6": [
+       13,
+       58
+      ],
+      "a7": [
+       44,
+       62
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "num": "12",
+   "core": false,
+   "phase": "Press",
+   "name": "Semi-zonal midfield",
+   "trigger": "Our forwards are pressing; mids protect the middle third.",
+   "why": "Man-marking everywhere leaves gaps; pure zonal leaves runners free. Marking only the dangerous middle third keeps us compact and still hard to play through.",
+   "zones": [
+    {
+     "k": "band",
+     "y0": 0,
+     "y1": 30.5,
+     "label": "ZONE 1"
+    },
+    {
+     "k": "band",
+     "y0": 30.5,
+     "y1": 61,
+     "label": "ZONE 2",
+     "hi": true
+    },
+    {
+     "k": "band",
+     "y0": 61,
+     "y1": 91.4,
+     "label": "ZONE 3"
+    }
+   ],
+   "points": [
+    "Zone 2 is ours: anyone who enters gets marked.",
+    "Outside zone 2: pressure and shape, not chasing.",
+    "Interchange freely — follow your player, then reset."
+   ],
+   "mistakes": [
+    "Getting dragged into zone 3 and leaving a hole behind.",
+    "Two mids marking the same player."
+   ],
+   "drill": "Zonal press game (hockeytraining.co.uk): attackers try to transfer the ball through to the other side — 5 points via the central player, 3 going direct; defenders score 5 for each interception. Coach: step, communicate, watch your shape. Reset from the other side.",
+   "jobs": {
+    "LM": "Mark anyone who enters your side of zone 2.",
+    "CM": "Screen the middle; take the central runner.",
+    "RM": "Tight on the receiver. Don’t let them turn.",
+    "LB": "Push up to cover the line ball."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "Midfield protects zone 2 with semi-zonal marking; elsewhere, pressure rather than man-marking. Half backs push up for line balls.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "Mids can man-mark their mids, or hold a flat line and “pocket press” the moment someone receives — and cut off the easy pass back.",
+      "refs": [
+       "ssp_press"
+      ]
+     },
+     {
+      "text": "Midfielders read the build-up and step in decisively when the ball enters the inside or outside pocket.",
+      "refs": [
+       "lead"
+      ]
+     },
+     {
+      "text": "Zonal defenders: step, communicate, watch your shape.",
+      "refs": [
+       "ht_zonal"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "Zones drawn as equal thirds."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Ball in zone 3. Mids hold the gaps behind the forwards — pressure, but no man-marking yet.",
+     "ballHolder": "a5",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       36
+      ],
+      "LCH": [
+       21,
+       26
+      ],
+      "RCH": [
+       34,
+       26
+      ],
+      "RB": [
+       47,
+       36
+      ],
+      "LM": [
+       19,
+       52
+      ],
+      "CM": [
+       27.5,
+       49
+      ],
+      "RM": [
+       36,
+       52
+      ],
+      "LW": [
+       15,
+       72
+      ],
+      "CF": [
+       27.5,
+       74
+      ],
+      "RW": [
+       40,
+       72
+      ]
+     },
+     "opp": {
+      "a5": [
+       27,
+       66
+      ],
+      "a6": [
+       13,
+       64
+      ],
+      "a7": [
+       42,
+       65
+      ],
+      "a1": [
+       20,
+       80
+      ],
+      "a2": [
+       35,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "Their mid runs into zone 2 → LM picks them up, man-to-man.",
+     "ballHolder": "a5",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       36
+      ],
+      "LCH": [
+       21,
+       26
+      ],
+      "RCH": [
+       34,
+       26
+      ],
+      "RB": [
+       47,
+       36
+      ],
+      "LM": [
+       15,
+       51
+      ],
+      "CM": [
+       27.5,
+       49
+      ],
+      "RM": [
+       36,
+       52
+      ],
+      "LW": [
+       15,
+       72
+      ],
+      "CF": [
+       27.5,
+       74
+      ],
+      "RW": [
+       40,
+       72
+      ]
+     },
+     "opp": {
+      "a5": [
+       27,
+       66
+      ],
+      "a6": [
+       13,
+       54
+      ],
+      "a7": [
+       42,
+       65
+      ],
+      "a1": [
+       20,
+       80
+      ],
+      "a2": [
+       35,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "Ball into zone 2. Get tight — don’t let them turn. CM screens the middle.",
+     "ballHolder": "a7",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       36
+      ],
+      "LCH": [
+       21,
+       26
+      ],
+      "RCH": [
+       34,
+       26
+      ],
+      "RB": [
+       47,
+       36
+      ],
+      "LM": [
+       15,
+       51
+      ],
+      "CM": [
+       31,
+       49
+      ],
+      "RM": [
+       41,
+       54
+      ],
+      "LW": [
+       15,
+       72
+      ],
+      "CF": [
+       27.5,
+       74
+      ],
+      "RW": [
+       40,
+       72
+      ]
+     },
+     "opp": {
+      "a5": [
+       27,
+       66
+      ],
+      "a6": [
+       13,
+       54
+      ],
+      "a7": [
+       40,
+       57
+      ],
+      "a1": [
+       20,
+       80
+      ],
+      "a2": [
+       35,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "Half backs push up to take the line balls.",
+     "ballHolder": "a7",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       9,
+       44
+      ],
+      "LCH": [
+       21,
+       26
+      ],
+      "RCH": [
+       34,
+       26
+      ],
+      "RB": [
+       47,
+       46
+      ],
+      "LM": [
+       15,
+       51
+      ],
+      "CM": [
+       31,
+       49
+      ],
+      "RM": [
+       41,
+       54
+      ],
+      "LW": [
+       15,
+       72
+      ],
+      "CF": [
+       27.5,
+       74
+      ],
+      "RW": [
+       40,
+       72
+      ]
+     },
+     "opp": {
+      "a5": [
+       27,
+       66
+      ],
+      "a6": [
+       13,
+       54
+      ],
+      "a7": [
+       40,
+       57
+      ],
+      "a1": [
+       20,
+       80
+      ],
+      "a2": [
+       35,
+       80
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "num": "13",
+   "core": true,
+   "phase": "Defend",
+   "name": "Spare man & the shift",
+   "trigger": "They’re attacking in our half.",
+   "why": "A failed tackle in our 23 is a goal chance for them. Holding the attacker up buys time for the spare man to arrive and turn a 1v1 into a 2v1.",
+   "zones": [],
+   "points": [
+    "Hold up first; tackle only when you’re sure — two hands on the stick in the D.",
+    "Ball side steps up, far side tucks in to protect the middle.",
+    "Spare man and keeper do the talking — names, not just “man on”."
+   ],
+   "mistakes": [
+    "One-handed lunges in the circle — the most common way to give away a penalty corner.",
+    "Half backs marking space by the far sideline."
+   ],
+   "drill": "6v5 in our 23. Stop-start: on the whistle everyone freezes and checks their position before play restarts.",
+   "jobs": {
+    "LCH": "Spare: free, organising, covers through balls and beaten players.",
+    "RCH": "Man-marks their CF; swaps sides as needed.",
+    "LB": "Tuck in when the ball is on the far side.",
+    "RB": "Delay. Show them outside. Wait for help."
+   },
+   "sources": {
+    "status": "src",
+    "from": [
+     {
+      "text": "One centre half is the spare (free, calling, ball-body-goal, picking up anyone beaten); the other man-marks. Half backs tuck in on a switch. Hold up for the 2v1.",
+      "refs": [
+       "kuijper"
+      ]
+     },
+     {
+      "text": "When the ball moves to one side, the ball-side defender steps up and the weak-side defender tucks in to protect the middle.",
+      "refs": [
+       "lead"
+      ]
+     },
+     {
+      "text": "Near our goal, convert to man-to-man: touch tight, shoulder to shoulder.",
+      "refs": [
+       "ssp_press"
+      ]
+     },
+     {
+      "text": "Defend in the circle with two hands — one-handed tackles in the D give away most penalty corners.",
+      "refs": [
+       "ths_lc"
+      ]
+     },
+     {
+      "text": "Let the free defender make the calls; the keeper can see the extra attacker first.",
+      "refs": [
+       "ths_lc"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The exact sequence and positions."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "Ball on our left. Man-to-man everywhere; the LCH is spare — free, talking, covering the middle.",
+     "ballHolder": "f1",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       13,
+       27
+      ],
+      "LCH": [
+       27,
+       14
+      ],
+      "RCH": [
+       25,
+       21
+      ],
+      "RB": [
+       41,
+       23
+      ],
+      "LM": [
+       15,
+       42
+      ],
+      "CM": [
+       30,
+       36
+      ],
+      "RM": [
+       42,
+       42
+      ],
+      "LW": [
+       14,
+       58
+      ],
+      "CF": [
+       27.5,
+       60
+      ],
+      "RW": [
+       42,
+       58
+      ]
+     },
+     "opp": {
+      "f1": [
+       11,
+       30
+      ],
+      "f2": [
+       26,
+       24
+      ],
+      "f3": [
+       42,
+       26.5
+      ],
+      "m1": [
+       30,
+       39.5
+      ],
+      "m2": [
+       16,
+       45
+      ]
+     }
+    },
+    {
+     "caption": "Ball back inside. LB tucks in — marking a player on the far line is marking space.",
+     "ballHolder": "m1",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       18,
+       25
+      ],
+      "LCH": [
+       27,
+       14
+      ],
+      "RCH": [
+       25,
+       21
+      ],
+      "RB": [
+       41,
+       23
+      ],
+      "LM": [
+       15,
+       42
+      ],
+      "CM": [
+       30,
+       36
+      ],
+      "RM": [
+       42,
+       42
+      ],
+      "LW": [
+       14,
+       58
+      ],
+      "CF": [
+       27.5,
+       60
+      ],
+      "RW": [
+       42,
+       58
+      ]
+     },
+     "opp": {
+      "f1": [
+       7,
+       34
+      ],
+      "f2": [
+       26,
+       24
+      ],
+      "f3": [
+       42,
+       26.5
+      ],
+      "m1": [
+       30,
+       39.5
+      ],
+      "m2": [
+       16,
+       45
+      ]
+     }
+    },
+    {
+     "caption": "Switched right. RB holds the attacker up — don’t dive in. Spare man slides across.",
+     "ballHolder": "f3",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       21,
+       22
+      ],
+      "LCH": [
+       32,
+       16
+      ],
+      "RCH": [
+       25,
+       21
+      ],
+      "RB": [
+       45,
+       26
+      ],
+      "LM": [
+       15,
+       42
+      ],
+      "CM": [
+       30,
+       36
+      ],
+      "RM": [
+       42,
+       42
+      ],
+      "LW": [
+       14,
+       58
+      ],
+      "CF": [
+       27.5,
+       60
+      ],
+      "RW": [
+       42,
+       58
+      ]
+     },
+     "opp": {
+      "f1": [
+       7,
+       34
+      ],
+      "f2": [
+       26,
+       24
+      ],
+      "f3": [
+       46,
+       30
+      ],
+      "m1": [
+       30,
+       39.5
+      ],
+      "m2": [
+       16,
+       45
+      ]
+     }
+    },
+    {
+     "caption": "Attacker cuts inside — RB stays goal-side, spare man arrives. 2v1. Now win it.",
+     "ballHolder": "f3",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       21,
+       22
+      ],
+      "LCH": [
+       36,
+       17.5
+      ],
+      "RCH": [
+       25,
+       21
+      ],
+      "RB": [
+       38,
+       20
+      ],
+      "LM": [
+       15,
+       42
+      ],
+      "CM": [
+       30,
+       36
+      ],
+      "RM": [
+       42,
+       42
+      ],
+      "LW": [
+       14,
+       58
+      ],
+      "CF": [
+       27.5,
+       60
+      ],
+      "RW": [
+       42,
+       58
+      ]
+     },
+     "opp": {
+      "f1": [
+       7,
+       34
+      ],
+      "f2": [
+       26,
+       24
+      ],
+      "f3": [
+       39,
+       23
+      ],
+      "m1": [
+       30,
+       39.5
+      ],
+      "m2": [
+       16,
+       45
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "num": "14",
+   "core": false,
+   "phase": "Transition",
+   "name": "Win it, lose it",
+   "trigger": "The moment the ball changes hands in midfield.",
+   "why": "Straight after a turnover the team that won it is out of shape and heads-down. Press in the first five seconds, or go forward early if we won it.",
+   "zones": [],
+   "points": [
+    "Lose it: nearest three press — one on the ball, one closing the forward pass, one covering.",
+    "Five seconds, then drop into shape.",
+    "Win it: look forward first, and early."
+   ],
+   "mistakes": [
+    "The player furthest from the ball not moving — one bounce pass beats the press.",
+    "Pressing in silence — tell the presser what to take away (“force left”, “lock the line”)."
+   ],
+   "drill": "5v2 rondo with consequence (Sportplan): 12m square. If the two win it, they have five seconds to stop it on a target line; the five must counter-press immediately. Progress to a 7v7 half-pitch game where a regain inside five seconds scores double.",
+   "jobs": {
+    "CM": "Read the pass, step in, look forward first.",
+    "RW": "Stay wide on the turnover; when we lose it, press at once.",
+    "CF": "Show centrally — be the counter’s target.",
+    "LM": "When we lose it, sprint back goal-side."
+   },
+   "sources": {
+    "status": "adapt",
+    "from": [
+     {
+      "text": "On losing the ball, the nearest three become pressers: one on the ball, one closing the forward pass, one covering.",
+      "refs": [
+       "sp_cp"
+      ]
+     },
+     {
+      "text": "Club teams: man-oriented counter-press for five seconds, then drop into a zonal shape.",
+      "refs": [
+       "sp_cp"
+      ]
+     },
+     {
+      "text": "The presser needs to be told what to take away — “force left”, “lock the line”.",
+      "refs": [
+       "sp_cp"
+      ]
+     },
+     {
+      "text": "“5 seconds” as a transition identity; play forward early.",
+      "refs": [
+       "ht_prin"
+      ]
+     },
+     {
+      "text": "If the ball gets past the press, forwards get back and cover the retreating midfield.",
+      "refs": [
+       "kuijper"
+      ]
+     }
+    ],
+    "addedByUs": [
+     "The exact turnover sequence and positions."
+    ]
+   },
+   "steps": [
+    {
+     "caption": "They have it in midfield. We’re compact, CM screening the middle.",
+     "ballHolder": "a1",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       38
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       15,
+       50
+      ],
+      "CM": [
+       29,
+       49
+      ],
+      "RM": [
+       40,
+       51
+      ],
+      "LW": [
+       12,
+       66
+      ],
+      "CF": [
+       27.5,
+       68
+      ],
+      "RW": [
+       42,
+       66
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       14,
+       62
+      ],
+      "a4": [
+       30,
+       64
+      ],
+      "a5": [
+       44,
+       70
+      ],
+      "a6": [
+       27,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "CM steps in and intercepts. Turnover — everyone switches on.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       38
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       15,
+       50
+      ],
+      "CM": [
+       31,
+       55
+      ],
+      "RM": [
+       40,
+       51
+      ],
+      "LW": [
+       12,
+       66
+      ],
+      "CF": [
+       27.5,
+       68
+      ],
+      "RW": [
+       42,
+       66
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       14,
+       62
+      ],
+      "a4": [
+       30,
+       64
+      ],
+      "a5": [
+       44,
+       70
+      ],
+      "a6": [
+       27,
+       80
+      ]
+     }
+    },
+    {
+     "caption": "First look forward. Wide forwards stretch out; CF shows centrally while they scramble.",
+     "ballHolder": "CM",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       38
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       15,
+       50
+      ],
+      "CM": [
+       31,
+       58
+      ],
+      "RM": [
+       40,
+       51
+      ],
+      "LW": [
+       8,
+       74
+      ],
+      "CF": [
+       24,
+       74
+      ],
+      "RW": [
+       48,
+       73
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       16,
+       60
+      ],
+      "a4": [
+       30,
+       61
+      ],
+      "a5": [
+       44,
+       70
+      ],
+      "a6": [
+       27,
+       78
+      ]
+     }
+    },
+    {
+     "caption": "Early ball into the RW before they reset. RM runs to support.",
+     "ballHolder": "RW",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       38
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       15,
+       50
+      ],
+      "CM": [
+       31,
+       58
+      ],
+      "RM": [
+       44,
+       62
+      ],
+      "LW": [
+       8,
+       74
+      ],
+      "CF": [
+       24,
+       74
+      ],
+      "RW": [
+       48,
+       75
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       16,
+       60
+      ],
+      "a4": [
+       30,
+       61
+      ],
+      "a5": [
+       44,
+       70
+      ],
+      "a6": [
+       27,
+       78
+      ]
+     }
+    },
+    {
+     "caption": "RW loses it. Five-second rule: nearest players press immediately.",
+     "ballHolder": "a5",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       38
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       15,
+       50
+      ],
+      "CM": [
+       31,
+       58
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       8,
+       74
+      ],
+      "CF": [
+       24,
+       74
+      ],
+      "RW": [
+       47,
+       74
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       16,
+       60
+      ],
+      "a4": [
+       30,
+       61
+      ],
+      "a5": [
+       46,
+       76
+      ],
+      "a6": [
+       27,
+       78
+      ]
+     }
+    },
+    {
+     "caption": "Everyone else recovers goal-side — sprint, don’t jog — until we win it back or the shape is reset.",
+     "ballHolder": "a5",
+     "ours": {
+      "GK": [
+       27.5,
+       3
+      ],
+      "LB": [
+       8,
+       40
+      ],
+      "LCH": [
+       22,
+       28
+      ],
+      "RCH": [
+       33,
+       30
+      ],
+      "RB": [
+       47,
+       38
+      ],
+      "LM": [
+       20,
+       52
+      ],
+      "CM": [
+       28,
+       52
+      ],
+      "RM": [
+       44,
+       69
+      ],
+      "LW": [
+       16,
+       64
+      ],
+      "CF": [
+       32,
+       70
+      ],
+      "RW": [
+       47,
+       74
+      ]
+     },
+     "opp": {
+      "a1": [
+       22,
+       55
+      ],
+      "a2": [
+       38,
+       57
+      ],
+      "a3": [
+       16,
+       60
+      ],
+      "a4": [
+       30,
+       61
+      ],
+      "a5": [
+       46,
+       76
+      ],
+      "a6": [
+       27,
+       78
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
