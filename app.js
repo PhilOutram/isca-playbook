@@ -1,6 +1,6 @@
 // ISCA Playbook - home list, animated play detail, edit mode and local edits.
-import { VERSION, CHANGELOG } from "./version.js?v=0.01";
-import { createPitch, renderThumb } from "./pitch.js?v=0.01";
+import { VERSION, CHANGELOG } from "./version.js?v=0.02";
+import { createPitch, renderThumb } from "./pitch.js?v=0.02";
 
 // The ?v= stamp the service worker precaches with: VERSION without its leading "v".
 const STAMP = VERSION.replace(/^v/, "");

@@ -1,7 +1,7 @@
 // Offline-first service worker for the ISCA Playbook.
 // V must match VERSION in version.js: it names the cache and stamps every asset URL,
 // so publishing a new version replaces the whole set rather than mixing old and new.
-const V = "0.01";
+const V = "0.02";
 const CACHE = `isca-playbook-v${V}`;
 const ASSETS = [
   ".",
@@ -21,12 +21,16 @@ self.addEventListener("install", (event) => {
   self.skipWaiting();
 });
 
+// Delete only this app's older caches. Every app on philoutram.github.io shares one
+// origin and so one set of caches, and deleting the others would break their offline
+// copies.
+const isOldCache = (name) => name.startsWith("isca-playbook-v") && name !== CACHE;
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
       .then((keys) =>
-        Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+        Promise.all(keys.filter(isOldCache).map((k) => caches.delete(k))))
   );
   self.clients.claim();
 });
